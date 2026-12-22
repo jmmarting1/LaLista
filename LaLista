@@ -1,9 +1,7 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" refresh="3600"
 #EXTVLCOPT:network-caching=1000
 
-# ACTUALIZADO: 17/12/2026 14:06:20
-# TOTAL CANALES: 196
-# FUENTE: ELCANO
+# ACTUALIZADO: 22/12/2026 17:15
 
 #EXTINF:-1 tvg-id="DAZN_Baloncesto_720p_" tvg-name="DAZN Baloncesto 720p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN Baloncesto 720p *
 acestream://5f1649df93001f5373f26cd84eab8947b56e1325
@@ -731,6 +729,9 @@ acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_3_1080p_" tvg-name="M+ Liga de Campeones 3 DONUTS" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 3 DONUTS
 acestream://e9391650a52a1fd103935e8969c2da2fdc348fbb
 
+#EXTINF:-1 tvg-id="MOVISTAR_PLUS_720p_" tvg-name="MOVISTAR PLUS DONUTS" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS DONUTS
+acestream:// d2b5299ed45cbaf35482bb0869b2c2f75fbed64a
+
 #EXTINF:-1 tvg-id="MOVISTAR_PLUS_1080p_" tvg-name="MOVISTAR PLUS DONUTS" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS DONUTS
 acestream://96cc6b02a0ce66ed3a01d9904e7ee8db0f2da5d7
 
@@ -760,6 +761,18 @@ acestream://9e5da99bac88a4a3ed200d3bdf260b683145ca57
 
 #EXTINF:-1 tvg-id="M_Vamos_1080p_" tvg-name="M+ Vamos DONUTS" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="DEPORTES",M+ Vamos DONUTS
 acestream://1b0374aae74e9792034b21298d6b3dfa25bc60c1
+
+#EXTINF:-1 tvg-id="DAZN_1_720p_" tvg-name="DAZN 1 DONUTS" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 DONUTS
+acestream:// 49545d05f95846e93fd8f08da320be866995c550
+
+#EXTINF:-1 tvg-id="DAZN_1_1080p_" tvg-name="DAZN 1 DONUTS" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 DONUTS
+acestream:// 43572587b8e9fd112d43b66a36f8ab2c591d87d1
+
+#EXTINF:-1 tvg-id="DAZN_1_1080p_" tvg-name="DAZN 1 DONUTS" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 DONUTS
+acestream://626f30abf7243049bbb9035218784265976d3108
+
+#EXTINF:-1 tvg-id="DAZN_1_1080p_" tvg-name="DAZN 1 DONUTS" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 DONUTS
+acestream://bf63a4c8b96f3f75100c6863368bb142d6c67633
 
 #EXTINF:-1 tvg-id="DAZN_2_720p_" tvg-name="DAZN 2 DONUTS" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 2 DONUTS
 acestream://350bb4d726e2dd4dc4b2b17b59da783fdb07c11b
